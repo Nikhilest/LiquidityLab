@@ -1,0 +1,10 @@
+{
+  "cash": 10000000,
+  "lot": 100000,
+  "assets": [
+    {"name": "government", "holding": 30000000, "spread_bps": 20, "volume": 100000000, "impact": 0.005, "capacity": 20000000, "lag": 1},
+    {"name": "corporate", "holding": 60000000, "spread_bps": 60, "volume": 75000000, "impact": 0.0375, "capacity": 15000000, "lag": 2}
+  ],
+  "requests": [10000000, 25000000, 8000000],
+  "forecasts": [25000000, 0, 0]
+}
