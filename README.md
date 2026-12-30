@@ -1,4 +1,6 @@
-# LiquidityLab V1
+# Fund Liquidity Stress-Testing Simulator
+
+*Repository identifier: LiquidityLab · Version 1*
 
 An AI-assisted V1 of an offline simulator for a fictional open-end fund. It models withdrawals, trading costs and dated settlements. All inputs are synthetic. Use it for experiments and interview demonstrations, with no live trading, investment advice or production risk estimates.
 
